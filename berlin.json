@@ -1,0 +1,11 @@
+{
+    "name": "Berlin",
+    "populuation": 360000,
+    "isCaputal": true,
+    "area": {
+        "km": 1000,
+        "acres": 10
+    },
+    "languages": ["en", "de", "tu"]
+
+}
