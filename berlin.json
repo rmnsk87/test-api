@@ -1,11 +1,10 @@
 {
     "name": "Berlin",
-    "populuation": 360000,
-    "isCaputal": true,
+    "population": 3600000,
+    "isCapital": true,
     "area": {
-        "km": 1000,
-        "acres": 10
+        "km2": 891.7,
+        "acres": 220344
     },
-    "languages": ["en", "de", "tu"]
-
+    "languages": ["de", "en", "tr"]
 }
