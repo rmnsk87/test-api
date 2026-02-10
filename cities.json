@@ -1,4 +1,5 @@
-{
+[
+    {
     "name": "Berlin",
     "population": 3600000,
     "isCapital": true,
@@ -7,4 +8,19 @@
         "acres": 220344
     },
     "languages": ["de", "en", "tr"]
-}
+},
+    {
+        "name": "Paris",
+        "population": 2100000,
+        "isCapital": true,
+        "area": { "km2": 105.4, "acres": 26044 },
+        "languages": ["fr", "en"]
+    },
+    {
+        "name": "Rivne",
+        "population": 245000,
+        "isCapital": false,
+        "area": { "km2": 63.0, "acres": 15567 },
+        "languages": ["uk", "en"]
+    }
+]
